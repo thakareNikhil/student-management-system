@@ -18,3 +18,5 @@ if __name__ == "__main__":
     display_student()
     display_student_marks()
     calculate_average
+
+    
